@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "682902942732",
+    "project_id": "techtonic-store",
+    "storage_bucket": "techtonic-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682902942732:android:b4ec37303db1b8b835ea29",
+        "android_client_info": {
+          "package_name": "store.techtonic.techtonic_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "682902942732-nipq046updhegckeper2abaoilddtnpv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAv7TFRNqE5JRaDrNOo6IpQ_03DbGrM_Lc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "682902942732-nipq046updhegckeper2abaoilddtnpv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
